@@ -1,0 +1,74 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 30px;
+}
+
+.painel {
+  background-color: white;
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #333;
+}
+
+.contador {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.formulario {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 200px;
+  margin-right: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#btnRegistrar {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-remover {
+  background-color: #dc3545;
+  color: white;
+  margin-top: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background-color: #e9ecef;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+.atrasado {
+  background-color: #ffb3b3;
+  border: 2px solid red;
+}
+
+.status {
+  color: red;
+  font-weight: bold;
+}
